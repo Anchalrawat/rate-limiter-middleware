@@ -53,10 +53,8 @@ go run main.go
 *The server will start on `http://localhost:8080*`
 
 3. **Test the Rate Limiter**
-You can use `curl` to simulate traffic. The limit is set to **5 requests per minute**.
-Run this loop in your terminal to fire 10 requests rapidly:
 ```bash
-for i in {1..10}; do curl -i http://localhost:8080/; echo; done
+go run test.go
 
 ```
 
